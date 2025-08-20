@@ -1,0 +1,99 @@
+/* app_portafolio/static/css/styles.css */
+
+/* Paleta de colores suaves y modernos */
+:root {
+    --color-primario: #2c3e50;    /* Azul oscuro */
+    --color-secundario: #3498db; /* Azul claro */
+    --color-fondo: #ecf0f1;      /* Gris muy claro */
+    --color-texto: #34495e;      /* Gris oscuro */
+    --color-blanco: #ffffff;
+    --color-acento: #e74c3c;     /* Rojo suave */
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-custom {
+    background-color: var(--color-primario);
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: var(--color-blanco);
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--color-secundario);
+}
+
+.jumbotron-custom {
+    background-color: var(--color-blanco);
+    border-radius: 15px;
+    padding: 2rem;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid var(--color-secundario);
+    object-fit: cover;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    margin: 0 10px;
+    transition: transform 0.2s;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.tech-icon {
+    transition: transform 0.2s;
+}
+
+.tech-icon:hover {
+    transform: translateY(-5px);
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    color: var(--color-primario);
+    font-weight: bold;
+}
+
+.btn-custom {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+}
+
+.btn-custom:hover {
+    background-color: #2980b9; /* Un azul un poco más oscuro */
+    color: var(--color-blanco);
+}
+
+footer {
+    background-color: var(--color-primario);
+    color: var(--color-fondo);
+}

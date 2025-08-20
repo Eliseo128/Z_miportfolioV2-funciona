@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Inicio | Eliseo Nava{% endblock %}
+
+{% block content %}
+<div class="container text-center">
+    <div class="row">
+        <div class="col-md-8 mx-auto jumbotron-custom">
+            <img src="{% static 'images/foto.jpeg' %}" alt="Avatar de Eliseo Nava" class="avatar mb-4">
+            
+            <p class="lead">Hola, mi nombre es</p>
+            <h1 class="display-3 fw-bold">Eliseo Nava</h1>
+            <h2 class="text-muted">Yo soy Youtuber y Desarrollador</h2>
+            
+            <div class="mt-4">
+                <a href="#"><img src="{% static 'images/linkedin.jpeg' %}" alt="LinkedIn" class="social-icon"></a>
+                <a href="#"><img src="{% static 'images/github.jpeg' %}" alt="GitHub" class="social-icon"></a>
+                <a href="#"><img src="{% static 'images/youtube.jpeg' %}" alt="YouTube" class="social-icon"></a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

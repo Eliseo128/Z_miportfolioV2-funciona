@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Mis Proyectos{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center mb-5">Mis Proyectos</h1>
+    <div class="row g-4">
+        {% for proyecto in proyectos %}
+        <div class="col-md-4">
+            <div class="card h-100">
+                <img src="{% static proyecto.ruta_imagen %}" class="card-img-top" alt="{{ proyecto.titulo }}">
+                <div class="card-body">
+                    <h5 class="card-title">{{ proyecto.titulo }}</h5>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Experiencia Laboral{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center mb-5">Experiencia</h1>
+    <div class="row g-4 justify-content-center">
+        {% for exp in experiencia %}
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title">{{ exp.institucion }}</h4>
+                    <h6 class="card-subtitle mb-2 text-muted">{{ exp.puesto }}</h6>
+                    <p class="card-text">
+                        <strong>Periodo:</strong> {{ exp.fecha_inicio }} - {{ exp.fecha_fin }}
+                    </p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

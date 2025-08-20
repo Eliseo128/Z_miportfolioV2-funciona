@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Acerca de mí{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+            <img src="{% static 'images/foto.jpeg' %}" alt="Foto de Eliseo Nava" class="avatar">
+        </div>
+        <div class="col-md-8">
+            <h1 class="display-4">Hola !</h1>
+            <p class="lead">
+                Aporto una trayectoria diversa que abarca roles como formador de Django Full Stack, profesor de programación. Además, cuento con experiencia en la academia de Programación.
+            </p>
+            <p>
+                Como instructor full stack de Python, me dedico a ayudar a otros a aprender Python y Django, a la vez que mejoro continuamente mis habilidades de programación. Tengo una sólida base en Python y un profundo conocimiento de sus conceptos, sintaxis y mejores prácticas.
+            </p>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <div class="text-center">
+        <h2 class="mb-4">Mi Pila Tecnológica</h2>
+        <div class="d-flex justify-content-center flex-wrap">
+            <img src="{% static 'images/html.jpeg' %}" alt="HTML" width="70" height="70" class="m-3 tech-icon">
+            <img src="{% static 'images/css.jpeg' %}" alt="CSS" width="70" height="70" class="m-3 tech-icon">
+            <img src="{% static 'images/js.jpeg' %}" alt="JavaScript" width="70" height="70" class="m-3 tech-icon">
+            <img src="{% static 'images/python.jpeg' %}" alt="Python" width="70" height="70" class="m-3 tech-icon">
+            <img src="{% static 'images/django.jpeg' %}" alt="Django" width="70" height="70" class="m-3 tech-icon">
+            <img src="{% static 'images/react.jpeg' %}" alt="React" width="70" height="70" class="m-3 tech-icon">
+        </div>
+    </div>
+</div>
+{% endblock %}
